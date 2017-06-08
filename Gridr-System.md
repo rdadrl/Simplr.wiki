@@ -3,7 +3,7 @@ Gridr System is the core of positioning in Simplr. It uses a 20 Grid system in o
 
 If you had a page with a column with a width of 10 units in the middle of the page, Grindr would have a structure shown below;
 
-    &lt;div class="row"&gt;
+    <div class="row">;
         &lt;div class="col col-10 mv-5" /&gt;
     &lt;/div&gt;
 
