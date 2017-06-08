@@ -10,3 +10,9 @@ If you had a page with a column with a width of 10 units in the middle of the pa
 The columns created also has a 1.5% of pages width as a gap between them to create a easily readable structure.
 
 NOTE: Including "col-*" class requires "col" class to be included aswell. This is mandatory.
+
+##col-* Class
+col-* class is used to define width of the column. The number is defined by the 20 grid system.
+
+##mv-* Class
+mv-* class is used to move element from left by defined grid unit. This class is especially usefull when centering a column.
