@@ -17,4 +17,5 @@ To transfor text in Simplr, three classes are used:
 
 # Conclusion
 In order to have a text that is all uppercase, center aligned, and header (h1);
-      <h1 class="text-upper text-center">i am uppercase :)</h1>
+
+    `<h1 class="text-upper text-center">i am uppercase :)</h1>`
