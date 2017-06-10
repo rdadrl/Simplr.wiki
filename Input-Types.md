@@ -8,4 +8,5 @@ In order to customize your button, simply add Simplr customization classes. To c
     <button class="btn bg-warn border-danger border-lg text-upper text-white">Simplify!</button>
 
 Might be used, simply :)
+
 ![Button Preview](http://i.imgur.com/JBn9S82.png)
